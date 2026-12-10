@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "coin-remix"
-abstract: "Create attributed derivative-token manifests with parent mint references."
+abstract: "Static browser tool that turns key: value token lines (name, symbol, supply, plus any parentMint line you add) into a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte v1 limit. No parent lookup, attribution logic or minting. Runs locally."
 repository-code: "https://github.com/nirholas/coin-remix"
-url: "https://three.ws"
+url: "https://nirholas.github.io/coin-remix/"
 authors:
   - name: three.ws
     website: "https://three.ws"

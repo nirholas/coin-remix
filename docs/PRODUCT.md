@@ -2,13 +2,13 @@
 
 ## Job to be done
 
-Create attributed derivative-token manifests with parent mint references.
+Copy `key: value` token fields, including a parent mint line if you type one, into a hashed JSON `token2022` envelope with a fixed `atomicPlan` list and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does no parent lookup or minting.
 
 ## User flow
 
 1. Connect a Wallet Standard wallet to identify the creator and inspect v1 support.
 2. Edit the supplied token example.
-3. Generate a deterministic `txv1-labs/1` artifact with a SHA-256 content digest.
+3. Generate a `txv1-labs/1` artifact with a SHA-256 content digest.
 4. Inspect encoded bytes, predicted v1 parts, and transaction savings over legacy.
 5. Copy or download the artifact for review and later publication.
 
@@ -22,4 +22,4 @@ This release is safe to deploy as a non-custodial generator. It does not claim t
 
 ## Growth loop
 
-Every downloaded artifact includes the product slug and a deterministic content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
+Every downloaded artifact includes the product slug and a SHA-256 content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.

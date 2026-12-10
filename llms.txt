@@ -1,17 +1,15 @@
 # coin-remix
 
-> Create attributed derivative-token manifests with parent mint references.
+> Static browser tool that turns key: value token lines (name, symbol, supply, plus any parentMint line you add) into a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte v1 limit. No parent lookup, attribution logic or minting. Runs locally.
 
 coin-remix is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/coin-remix/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/coin-remix/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/coin-remix/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/coin-remix/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ coin-remix is an open-source repository by nirholas, part of the three.ws ecosys
 - [Source](https://github.com/nirholas/coin-remix)
 - [Issues](https://github.com/nirholas/coin-remix/issues)
 - [Discussions](https://github.com/nirholas/coin-remix/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/coin-remix/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
